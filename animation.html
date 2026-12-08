@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            display:flex;
+            height:100vh;
+            align-items: flex-end;
+        }
+        #ball{
+            
+            height:80px;
+            width:80px;
+            background-color: aqua;
+            border:2px solid black;
+            border-radius:50%;
+            animation: bounce 5s ;
+
+            animation-timing-function: ease-in;
+            animation-delay:2s;
+            animation-iteration-count: 2;
+            animation-direction:reverse;
+        }
+       /* 
+       animation-direction:reverse;
+       does the code to-from;
+       alternate:forward-backward-forward;
+       alternate reverse:backward-forward-backward;
+       animation fill mode:decides when the animation comes at final position the state will be if animation final state;
+       animation shorthand:animation;
+       
+       @keyframes bounce{
+            from{
+                transform:translateY(-3000px);
+            }
+            to{
+                background-color: blue;
+            }*/
+
+            @keyframes bounce{
+            0%{
+                transform:translateY(0px);
+            }
+            50%{
+                transform:translateY(-400px);
+            }
+            100%{
+                transform:translateY(-800px);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div id="ball"></div>
+</body>
+</html>
