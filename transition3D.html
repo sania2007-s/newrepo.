@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            display:flex;
+            height: 100vh;
+               perspective: 200px;
+               justify-content: center;
+               align-items: center;
+               /*perspective always applies to the parent*/
+        }
+        div{
+            height: 100px;
+            width: 100px;
+            border:2px solid red;
+            background-color: aquamarine;
+            transform: rotateZ(47deg);
+            transform: rotate3d(1,2,0,45deg);
+            /*transform:translate3d(x,y,z);
+            persperctive always more than translate*/
+            transform: scaleZ(2);
+            transform: scale3d(2,3,4);
+           /* transform: scale(), transform:scale3d(); if we want to implement
+            multiple properties we can write them in one line as writing in next line overwrites the property*/
+        }
+    </style>
+</head>
+<body>
+    <div>hello</div>
+</body>
+</html>
